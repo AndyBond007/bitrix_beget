@@ -1,6 +1,6 @@
 <?
-define('C_REST_CLIENT_ID','local.6941af7d5b7ba3.89052539');//Application ID
-define('C_REST_CLIENT_SECRET','FxBjv6IPm8HVzp1Dp0hSRxC0r6l2H4PbxP7VfOisHulFa2mi4V');//Application key
+// define('C_REST_CLIENT_ID','local.69440903a18294.47471688');//Application ID
+// define('C_REST_CLIENT_SECRET','Bvr7n4j0ULiGxg9yy0SZntDb9Ed8afpuISe4wcXu8Qy8AveCyO');//Application key
 // or
 // define('C_REST_WEB_HOOK_URL','https://rest-course.bitrix24.ru/rest/1/nk64s8i9292bhamp/');//url on creat Webhook
 

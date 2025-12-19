@@ -1,8 +1,8 @@
 <?
-//define('C_REST_CLIENT_ID','local.5c8bb1b0891cf2.87252039');//Application ID
-//define('C_REST_CLIENT_SECRET','SakeVG5mbRdcQet45UUrt6q72AMTo7fkwXSO7Y5LYFYNCRsA6f');//Application key
+define('C_REST_CLIENT_ID','local.69440903a18294.47471688');//Application ID
+define('C_REST_CLIENT_SECRET','Bvr7n4j0ULiGxg9yy0SZntDb9Ed8afpuISe4wcXu8Qy8AveCyO');//Application key
 // or
-define('C_REST_WEB_HOOK_URL','https://rest-course.bitrix24.ru/rest/1/bapf0jeuh911x5bs/');//url on creat Webhook
+// define('C_REST_WEB_HOOK_URL','https://rest-course.bitrix24.ru/rest/1/bapf0jeuh911x5bs/');//url on creat Webhook
 
 //define('C_REST_CURRENT_ENCODING','windows-1251');
 //define('C_REST_IGNORE_SSL',true);//turn off validate ssl by curl

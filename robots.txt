@@ -1,2 +1,5 @@
 User-agent: *
 Disallow: /
+RewriteEngine on
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
