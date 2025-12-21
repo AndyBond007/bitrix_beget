@@ -50,6 +50,9 @@ class SpecWorkTable extends DataManager
 
             //Идентификатор ответственного
             ( new IntegerField( 'RESPONSIBLE_ID' ) )->configureRequired(),
+            
+            //Идентификатор сделки
+            ( new IntegerField( 'DEAL_ID' ) )->configureRequired(),
 
             //Коментарий
             ( new TextField( 'COMMENT' ) ),
